@@ -1,0 +1,48 @@
+{
+  "name": "web2data",
+  "version": "0.1.0-beta.0",
+  "description": "Extract structured data from any webpage using AI. Open-source Firecrawl alternative.",
+  "type": "module",
+  "bin": {
+    "web2data": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "package.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": [
+    "web-scraping",
+    "ai",
+    "llm",
+    "data-extraction",
+    "mcp",
+    "playwright",
+    "firecrawl-alternative"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@hono/node-server": "^1.14.1",
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "hono": "^4.7.10",
+    "openai": "^4.96.0",
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}
